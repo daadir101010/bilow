@@ -1,0 +1,108 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.sawir img{
+    animation-name: img;
+    animation-duration: 3s;
+    animation-iteration-count: 3;
+}
+@keyframes img{
+    from{
+        transform: scale(0.5);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+.rotate
+{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 40px;
+    margin-top: 100px;
+}
+@keyframes rotate{
+    0%{  transform:rotate(0deg);}
+    90%{transform:rotate(270deg);}
+    100%{transform:rotate(360deg);
+    background-color: red;}
+    
+}
+.translate{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(13, 228, 228);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 400px;
+    margin-top: 100px;
+}
+
+@keyframes translate2{
+    0%{
+        transform: translate(0px,-200px);
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+}
+@keyframes transilation{
+    0%{
+        transform: transilation(0px,200px);
+    }
+    
+    100%{
+
+        transform:transilation(0px,200px)
+    }
+}
+
+
+.skew{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(13, 228, 228);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding-left: 40px;
+    margin-left: 400px;
+    margin-top: 100px;
+    animation-name: skew1;
+    animation-duration: 3s;
+    
+}
+
+@keyframes skew1{
+    0%{transform: skew(0deg,180deg);}
+    100%{transform: skew(0deg,30deg);}
+    25%{font-size: 20px;}
+    30%{transform: translate(600px);}
+    80%{text-align: center;}
+    16%
+    {background-color: brown;}
+    20%{margin-top: 100px;}
+    6%{transform: scale(0deg);}
+    9%{transform: skew(0deg);}
+    43%{transform: rotate(180deg);}
+    70%{transform: rotate(360deg);}
+    32%
+    {background-color: antiquewhite;}
+    87%
+    {background-color: black;}
+    72%
+    {background-color: darkorange;}
+
+
+}
+  
+
